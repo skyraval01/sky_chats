@@ -1,0 +1,58 @@
+import '../models/chat_model.dart';
+
+const List<ChatModel> sampleChats = [
+  ChatModel(
+    id: '1',
+    uid: '',
+    name: 'Rahul Patel',
+    message: 'Hey! How are you?',
+    time: '10:45 AM',
+    avatar: 'R',
+    unread: 2,
+    online: true,
+  ),
+  ChatModel(
+    id: '2',
+    uid: 'J1hDlp87VGMfXPouuj94sApxTC22',
+    name: 'Aarav',
+    message: 'Hey! How are you?',
+    time: '10:45 AM',
+    avatar: 'A',
+    unread: 0,
+    online: true,
+  ),
+  ChatModel(
+    id: '3',
+    uid: '',
+    name: 'Meet Shah',
+    message: 'Send me the project.',
+    time: 'Yesterday',
+    avatar: 'M',
+    unread: 3,
+    online: false,
+  ),
+  ChatModel(
+    id: '4',
+    uid: '',
+    name: 'Neha Joshi',
+    message: 'Thank you 😊',
+    time: 'Yesterday',
+    avatar: 'N',
+  ),
+  ChatModel(
+    id: '5',
+    uid: '',
+    name: 'Amit Kumar',
+    message: 'See you tomorrow!',
+    time: 'Monday',
+    avatar: 'A',
+  ),
+  ChatModel(
+    id: '6',
+    uid: '',
+    name: 'Karan Mehta',
+    message: 'Good morning!',
+    time: 'Sunday',
+    avatar: 'K',
+  ),
+];

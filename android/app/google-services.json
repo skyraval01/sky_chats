@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "528667365286",
+    "project_id": "skyvoice-716db",
+    "storage_bucket": "skyvoice-716db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528667365286:android:c9955e3c8bac42f6938967",
+        "android_client_info": {
+          "package_name": "com.example.skyvoice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRLJMolBN8PBNPTr2yGQemhJKTxowYbN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
